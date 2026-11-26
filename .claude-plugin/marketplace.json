@@ -15,6 +15,14 @@
       "source": "./skills/writing-guide",
       "skills": ["./"],
       "strict": false
+    },
+    {
+      "name": "testing-workflow",
+      "description": "테스트를 작성하거나 고칠 때 따르는 테스트 규칙과 변이 테스트 절차",
+      "version": "0.1.0",
+      "source": "./skills/testing-workflow",
+      "skills": ["./"],
+      "strict": false
     }
   ]
 }
